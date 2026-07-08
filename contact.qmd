@@ -1,0 +1,18 @@
+---
+title: "Contact"
+description: "Contact information for Jennifer Sanchez."
+---
+
+## Contact
+
+Thank you for visiting my portfolio. I am open to internships, entry-level marketing opportunities, and projects related to social media, entertainment marketing, brand marketing, customer experience, or analytics.
+
+::: {.section-card}
+**Email:** Jennifersanchez94hes@gmail.com  
+**LinkedIn:** [linkedin.com/in/jennifer-sanchez-62a635201](https://www.linkedin.com/in/jennifer-sanchez-62a635201)  
+**GitHub:** [github.com/Jennifersanchez94hes-sudo](https://github.com/Jennifersanchez94hes-sudo)
+:::
+
+::: {.soft-callout}
+My goal is to keep learning, build a stronger marketing portfolio, and bring both creativity and customer understanding into my next role.
+:::

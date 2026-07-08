@@ -1,0 +1,61 @@
+---
+title: "Jennifer Sanchez | Marketing Portfolio"
+description: "Marketing portfolio for Jennifer Sanchez, a Cal Poly Pomona Marketing Management student focused on social media, customer experience, and analytics."
+---
+
+::: {.hero}
+::: {.hero-grid}
+::: {}
+<div class="kicker">Marketing Portfolio</div>
+
+# Hi, I'm Jennifer.
+
+<p class="lede">I'm a Marketing Management student at Cal Poly Pomona. I like work that mixes creativity with real customer behavior — social media, brand campaigns, events, retail, and analytics.</p>
+
+I built this site to keep my class projects, dashboards, and marketing work in one place. It shows what I have been learning in Quarto, Google Analytics, data dashboards, and digital marketing while also reflecting the customer-facing experience I get from working at Nordstrom.
+
+::: {.badges}
+<span class="badge-pill">Cal Poly Pomona</span>
+<span class="badge-pill">Marketing Management</span>
+<span class="badge-pill">GA4</span>
+<span class="badge-pill">Social Media</span>
+<span class="badge-pill">Retail + Customer Experience</span>
+:::
+
+[View My Projects](projects.qmd){.btn .btn-primary} [View Resume](resume.qmd){.btn .btn-outline-primary}
+:::
+
+::: {.photo-card}
+![](images/headshot.jpeg){fig-alt="Jennifer Sanchez in Japan"}
+<div class="caption-note">A photo from my Japan trip — I wanted this portfolio to feel like me, not a stock template.</div>
+:::
+:::
+:::
+
+## What this portfolio shows
+
+::: {.card-grid}
+::: {.info-card}
+### Marketing projects
+Campaign writing, customer profiles, event promotion, market research, and business ideas from my coursework.
+:::
+
+::: {.info-card}
+### Analytics practice
+Google Analytics 4, dashboard design, traffic sources, conversions, and KPI reporting.
+:::
+
+::: {.info-card}
+### Customer experience
+Retail sales has helped me understand how people make decisions, ask questions, and respond to recommendations.
+:::
+
+::: {.info-card}
+### Career direction
+I'm interested in entertainment marketing, brand partnerships, social media, digital marketing, and entry-level analytics work.
+:::
+:::
+
+::: {.soft-callout}
+My goal is simple: keep growing as a marketer who can understand people, make content that connects, and use data to explain what is working.
+:::

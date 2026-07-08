@@ -1,0 +1,34 @@
+---
+title: "Google Analytics"
+description: "Google Analytics 4 work and certification reflection by Jennifer Sanchez."
+---
+
+## Google Analytics 4
+
+I completed a Google Analytics certification/reflection assignment and used it to better understand how websites and campaigns are measured. GA4 helped me connect marketing work to numbers like users, sessions, engagement, conversions, traffic sources, and attribution.
+
+[Open GA4 Certification Reflection](files/ga4_certification_reflection.html){.btn .btn-primary}
+
+## What I learned
+
+::: {.card-grid}
+::: {.info-card}
+### Reports vs. explorations
+Reports are useful for quick performance checks, while explorations let you dig deeper into paths, funnels, and audience behavior.
+:::
+
+::: {.info-card}
+### Traffic acquisition
+Traffic sources help explain where visitors came from and which marketing channels need more attention.
+:::
+
+::: {.info-card}
+### Conversions
+Conversions connect marketing activity to business goals, which makes reporting more useful.
+:::
+
+::: {.info-card}
+### Better questions
+Analytics is not only about numbers. It helps marketers ask better questions about content, campaigns, and audience behavior.
+:::
+:::

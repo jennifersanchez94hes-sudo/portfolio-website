@@ -1,0 +1,38 @@
+---
+title: "Dashboard"
+description: "Marketing performance dashboard example by Jennifer Sanchez."
+---
+
+## Marketing performance dashboard
+
+This dashboard is a portfolio example of the kind of reporting I have been learning to read and build. It shows common digital marketing metrics like users, sessions, engagement rate, conversions, traffic sources, devices, top pages, and campaign performance.
+
+![](images/marketing_dashboard.png){.dashboard-img fig-alt="Digital marketing performance dashboard"}
+
+## What I would look for first
+
+::: {.card-grid}
+::: {.info-card}
+### Traffic sources
+I would compare organic search, direct traffic, paid search, social, and referral traffic to see which channels are bringing people to the website.
+:::
+
+::: {.info-card}
+### Conversion rate
+I would look at whether more traffic is actually leading to actions, not just visits.
+:::
+
+::: {.info-card}
+### Top pages
+Top pages help show what people are interested in and where content is performing best.
+:::
+
+::: {.info-card}
+### Device behavior
+Knowing whether visitors are mostly on desktop or mobile helps with website and content decisions.
+:::
+:::
+
+::: {.soft-callout}
+The main takeaway: a dashboard should make the next marketing decision easier to understand.
+:::

@@ -1,0 +1,48 @@
+---
+title: "Marketing Projects"
+description: "Marketing, analytics, and campaign projects by Jennifer Sanchez."
+---
+
+## Projects
+
+These projects come from my marketing, analytics, entrepreneurship, and communications coursework. I included a mix of creative work and data-focused work because that is the kind of marketing career I want to build.
+
+::: {.project-grid}
+::: {.project-card}
+<div class="small-label">Entrepreneurship</div>
+### AI Dispatch Solutions
+A business brief for an AI-powered emergency dispatch platform. My section focused on marketing, business development, branding, outreach, and how the company could build trust with public safety agencies.
+
+**What I practiced:** value proposition, target customer, market demand, business writing, and team role descriptions.
+:::
+
+::: {.project-card}
+<div class="small-label">Market Research</div>
+### Red Bull Sugar-Free Research
+A class research project about Gen Z consumers and sugar-free energy drinks. The project looked at health motivation, price sensitivity, flavor preferences, and how social media could influence purchase behavior.
+
+**What I practiced:** hypotheses, audience analysis, survey thinking, product positioning, and consumer behavior.
+:::
+
+::: {.project-card}
+<div class="small-label">Campaign Writing</div>
+### City of Duarte Event Campaign
+A communications exercise for the Duarte Independence Day Celebration. I created promotional copy for a press release, social media caption, and event graphic direction.
+
+**What I practiced:** community marketing, public information writing, event promotion, and matching tone to an audience.
+:::
+
+::: {.project-card}
+<div class="small-label">Analytics</div>
+### Google Analytics 4 Reflection
+A Google Analytics project where I reviewed GA4 reports, explored traffic and engagement concepts, and reflected on how analytics can support campaign decisions.
+
+**What I practiced:** traffic acquisition, engagement, conversions, attribution basics, and reporting.
+:::
+:::
+
+## How I think about marketing
+
+::: {.soft-callout}
+Marketing is not just making something look good. It is understanding who the audience is, what they care about, what action you want them to take, and how you can tell whether the message worked.
+:::

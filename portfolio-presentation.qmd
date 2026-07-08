@@ -1,0 +1,61 @@
+---
+title: "Jennifer Sanchez Portfolio Presentation"
+author: "Jennifer Sanchez"
+format:
+  revealjs:
+    theme: simple
+    slide-number: true
+    transition: fade
+    embed-resources: true
+---
+
+## Jennifer Sanchez
+
+Marketing Management Student  
+Cal Poly Pomona
+
+Digital Marketing • Social Media • Customer Experience • Analytics
+
+![](../images/profile-square.jpg){width="240"}
+
+## About Me
+
+I am studying Marketing Management and building toward a career in entertainment, brand, or digital marketing.
+
+I like marketing because it combines creativity, people, and strategy.
+
+## Experience
+
+**Nordstrom Sales Associate**  
+Customer communication, product recommendations, sales, and customer experience.
+
+**Social Media Intern**  
+Trend research, content ideas, and audience engagement.
+
+**Personal Assistant**  
+Organization, communication, and task management.
+
+## Projects in My Portfolio
+
+- AI Dispatch Solutions business brief
+- Red Bull sugar-free market research
+- Duarte Independence Day campaign writing
+- Google Analytics 4 certification/reflection
+- Marketing performance dashboard
+
+## Dashboard Example
+
+![](../images/marketing_dashboard.png){width="86%"}
+
+## What I Learned
+
+Good marketing needs both creativity and proof.
+
+I want to keep learning how to plan campaigns, understand audiences, and use analytics to improve decisions.
+
+## Contact
+
+Jennifer Sanchez  
+Jennifersanchez94hes@gmail.com  
+linkedin.com/in/jennifer-sanchez-62a635201  
+github.com/Jennifersanchez94hes-sudo

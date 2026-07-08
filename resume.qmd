@@ -1,0 +1,12 @@
+---
+title: "Resume"
+description: "Resume for Jennifer Sanchez."
+---
+
+## Resume
+
+My resume includes my customer service, social media, assistant, and education experience.
+
+[Download Resume PDF](files/Jennifer_Sanchez_Resume.pdf){.btn .btn-primary}
+
+<iframe src="files/Jennifer_Sanchez_Resume.pdf" width="100%" height="780" style="border:1px solid #eadedb; border-radius:18px;"></iframe>

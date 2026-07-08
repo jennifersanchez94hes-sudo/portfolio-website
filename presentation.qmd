@@ -1,0 +1,14 @@
+---
+title: "Portfolio Presentation"
+description: "RevealJS presentation for Jennifer Sanchez portfolio website."
+---
+
+## Portfolio presentation
+
+This presentation summarizes who I am, what I am studying, the projects included in my portfolio, and how I connect marketing creativity with analytics.
+
+[Open Presentation](presentation/portfolio-presentation.html){.btn .btn-primary}
+
+::: {.soft-callout}
+The presentation is included to show that I can organize marketing work in a clear visual format and publish it as part of a Quarto website.
+:::

@@ -1,0 +1,49 @@
+---
+title: "About Me"
+description: "About Jennifer Sanchez, marketing student and aspiring digital marketing professional."
+---
+
+![](images/profile-square.jpg){.profile-inline fig-alt="Jennifer Sanchez profile photo"}
+
+## About me
+
+I'm Jennifer Sanchez, a Marketing Management student at California State Polytechnic University, Pomona. I transferred from Pasadena City College, where I studied Business Marketing, and I am working toward a career in marketing after graduation.
+
+I am especially interested in entertainment marketing, social media, brand partnerships, events, and the data behind campaigns. I like seeing how a marketing idea starts as a message, turns into content, and then gets measured through engagement, traffic, or sales.
+
+## Experience that shaped me
+
+::: {.section-card}
+### Nordstrom — Sales Associate
+Working in retail has taught me how important communication is. I talk with customers, listen to what they need, recommend products, and adjust quickly depending on the person. That experience helps me think about marketing from the customer's point of view.
+
+### Max's Mexican Cuisine — Social Media Intern
+I helped with social media ideas, trends, and ways to reach new audiences. This role made me more interested in digital marketing and how businesses can use content to stay connected with their community.
+
+### Personal Assistant
+This role helped me become more organized, dependable, and comfortable balancing different tasks at once.
+:::
+
+## Skills I am building
+
+::: {.card-grid}
+::: {.info-card}
+### Marketing
+Social media, brand messaging, campaign planning, customer profiles, audience research, and event promotion.
+:::
+
+::: {.info-card}
+### Analytics
+Google Analytics 4, dashboard interpretation, KPI tracking, website traffic, conversions, and basic reporting.
+:::
+
+::: {.info-card}
+### Technical
+Quarto, GitHub Pages, RStudio/Positron basics, Looker Studio concepts, Microsoft Office, and presentation design.
+:::
+
+::: {.info-card}
+### Professional
+Communication, time management, attention to detail, customer service, teamwork, and organization.
+:::
+:::
